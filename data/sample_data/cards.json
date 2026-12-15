@@ -1,0 +1,61 @@
+
+{
+  "sets": [
+    {
+      "key": "base_set",
+      "name": "Base Set",
+      "series": "Original",
+      "release_date": "1999-01-09",
+      "total_cards": 102,
+      "api_source": "sample",
+      "api_source_id": "base-set"
+    },
+    {
+      "key": "evolutions",
+      "name": "Evolutions",
+      "series": "XY",
+      "release_date": "2016-11-02",
+      "total_cards": 108,
+      "api_source": "sample",
+      "api_source_id": "xy-evolutions"
+    },
+    {
+      "key": "champions_path",
+      "name": "Champion's Path",
+      "series": "Sword & Shield",
+      "release_date": "2020-09-25",
+      "total_cards": 80,
+      "api_source": "sample",
+      "api_source_id": "champions-path"
+    }
+  ],
+  "cards": [
+    {
+      "set_key": "base_set",
+      "name": "Charizard",
+      "card_number": "4/102",
+      "rarity": "Holo Rare",
+      "variant": "standard",
+      "api_source": "sample",
+      "api_source_id": "base-set-charizard-4"
+    },
+    {
+      "set_key": "evolutions",
+      "name": "Charizard",
+      "card_number": "11/108",
+      "rarity": "Holo Rare",
+      "variant": "standard",
+      "api_source": "sample",
+      "api_source_id": "evolutions-charizard-11"
+    },
+    {
+      "set_key": "champions_path",
+      "name": "Charizard VMAX",
+      "card_number": "074/073",
+      "rarity": "Secret Rare",
+      "variant": "Rainbow",
+      "api_source": "sample",
+      "api_source_id": "champions-path-charizard-74"
+    }
+  ]
+}
