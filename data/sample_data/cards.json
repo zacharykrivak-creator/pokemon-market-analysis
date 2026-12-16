@@ -2,60 +2,100 @@
 {
   "sets": [
     {
-      "key": "base_set",
+      "id": "base1",
       "name": "Base Set",
       "series": "Original",
       "release_date": "1999-01-09",
       "total_cards": 102,
-      "api_source": "sample",
-      "api_source_id": "base-set"
+      "image_url": null
     },
     {
-      "key": "evolutions",
+      "id": "xy12",
       "name": "Evolutions",
       "series": "XY",
       "release_date": "2016-11-02",
       "total_cards": 108,
-      "api_source": "sample",
-      "api_source_id": "xy-evolutions"
+      "image_url": null
     },
     {
-      "key": "champions_path",
+      "id": "swsh35",
       "name": "Champion's Path",
       "series": "Sword & Shield",
       "release_date": "2020-09-25",
       "total_cards": 80,
-      "api_source": "sample",
-      "api_source_id": "champions-path"
+      "image_url": null
     }
   ],
   "cards": [
     {
-      "set_key": "base_set",
+      "id": "base1-4",
+      "set_id": "base1",
       "name": "Charizard",
-      "card_number": "4/102",
+      "number": "4",
       "rarity": "Holo Rare",
-      "variant": "standard",
-      "api_source": "sample",
-      "api_source_id": "base-set-charizard-4"
+      "image_url": null,
+      "source": "sample",
+      "source_id": "base1-4"
     },
     {
-      "set_key": "evolutions",
-      "name": "Charizard",
-      "card_number": "11/108",
+      "id": "base1-2",
+      "set_id": "base1",
+      "name": "Blastoise",
+      "number": "2",
       "rarity": "Holo Rare",
-      "variant": "standard",
-      "api_source": "sample",
-      "api_source_id": "evolutions-charizard-11"
+      "image_url": null,
+      "source": "sample",
+      "source_id": "base1-2"
     },
     {
-      "set_key": "champions_path",
+      "id": "base1-15",
+      "set_id": "base1",
+      "name": "Venusaur",
+      "number": "15",
+      "rarity": "Holo Rare",
+      "image_url": null,
+      "source": "sample",
+      "source_id": "base1-15"
+    },
+    {
+      "id": "base1-58",
+      "set_id": "base1",
+      "name": "Pikachu",
+      "number": "58",
+      "rarity": "Common",
+      "image_url": null,
+      "source": "sample",
+      "source_id": "base1-58"
+    },
+    {
+      "id": "xy12-11",
+      "set_id": "xy12",
+      "name": "Charizard",
+      "number": "11",
+      "rarity": "Holo Rare",
+      "image_url": null,
+      "source": "sample",
+      "source_id": "xy12-11"
+    },
+    {
+      "id": "swsh35-74",
+      "set_id": "swsh35",
       "name": "Charizard VMAX",
-      "card_number": "074/073",
+      "number": "074",
       "rarity": "Secret Rare",
-      "variant": "Rainbow",
-      "api_source": "sample",
-      "api_source_id": "champions-path-charizard-74"
+      "image_url": null,
+      "source": "sample",
+      "source_id": "swsh35-74"
+    },
+    {
+      "id": "swsh35-3",
+      "set_id": "swsh35",
+      "name": "Gardevoir V",
+      "number": "016",
+      "rarity": "Ultra Rare",
+      "image_url": null,
+      "source": "sample",
+      "source_id": "swsh35-16"
     }
   ]
 }
