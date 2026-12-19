@@ -3,7 +3,7 @@ import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import CardDetails from "./pages/CardDetails";
 import "./App.css";
-
+import { CONDITIONS, RANGES } from "./constants";
 function App() {
   return (
     <BrowserRouter>

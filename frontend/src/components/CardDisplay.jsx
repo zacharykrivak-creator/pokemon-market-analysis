@@ -1,5 +1,6 @@
 
 import { Link } from "react-router-dom";
+import { CONDITIONS, RANGES } from "../constants";
 
 function CardDisplay({ card }) {
   return (
