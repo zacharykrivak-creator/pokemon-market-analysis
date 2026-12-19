@@ -7,6 +7,8 @@ from app.database import SessionLocal
 from app.models import Card, CardSet
 from app.schemas import CardResponse, SetResponse
 from app.routes.prices import router as prices_router
+from app.routes.dashboard import router as dashboard_router
+
 
 app = FastAPI(title="Pokémon Market Analytics")
 
@@ -21,6 +23,7 @@ app.add_middleware(
 )
 
 app.include_router(prices_router)
+app.include_router(dashboard_router)
 
 def get_db():
     db = SessionLocal()

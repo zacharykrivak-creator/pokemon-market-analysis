@@ -80,3 +80,32 @@ export async function getPriceSummary(
 
   return response.json();
 }
+
+
+export async function getDashboard({
+  condition = "NM",
+  days = 30,
+  limit = 5,
+} = {}) {
+  const params = new URLSearchParams();
+
+  if (condition) params.append("condition", condition);
+
+  if (days !== null && days !== undefined) {
+    params.append("days", days);
+  }
+
+  if (limit !== null && limit !== undefined) {
+    params.append("limit", limit);
+  }
+
+  const response = await fetch(
+    `${API_URL}/dashboard?${params.toString()}`
+  );
+
+  if (!response.ok) {
+    throw new Error("Unable to retrieve dashboard data.");
+  }
+
+  return response.json();
+}

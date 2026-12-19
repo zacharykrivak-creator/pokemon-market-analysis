@@ -23,16 +23,16 @@ def get_db():
 
 
 @router.get(
-    "/cards/{card_id}/prices",
+    "/cards/{card_id}/prices/history",
     response_model=list[PriceResponse]
 )
 def get_card_prices(
     card_id: str,
-    condition: str = Query(default="NM"),
+    condition: str | None = Query(default=None),
     grading_company: str | None = Query(default=None),
     grade: Decimal | None = Query(default=None),
     source: str | None = Query(default=None),
-    days: int = Query(default=30, ge=1),
+    days: int | None = Query(default=None, ge=1),
     price_type: str | None = Query(default=None),
     db: Session = Depends(get_db)
 ):
@@ -41,15 +41,16 @@ def get_card_prices(
     if card is None:
         raise HTTPException(status_code=404, detail="Card not found")
 
-    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-
     query = db.query(Price).filter(
         Price.card_id == card_id,
         Price.condition == condition,
         Price.grading_company == grading_company,
-        Price.grade == grade,
-        Price.observed_at >= cutoff
+        Price.grade == grade
     )
+
+    if days is not None:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+        query = query.filter(Price.observed_at >= cutoff)
 
     if source:
         query = query.filter(Price.source == source)
@@ -57,9 +58,7 @@ def get_card_prices(
     if price_type:
         query = query.filter(Price.price_type == price_type)
 
-    prices = query.order_by(Price.observed_at.asc()).all()
-
-    return prices
+    return query.order_by(Price.observed_at.asc()).all()
 
 
 @router.get(
@@ -68,7 +67,10 @@ def get_card_prices(
 )
 def get_card_price_summary(
     card_id: str,
-    days: int = Query(default=30, ge=1),
+    days: int | None = Query(default=None, ge=1),
+    condition: str | None = Query(default=None),
+    grading_company: str | None = Query(default=None),
+    grade: Decimal | None = Query(default=None),
     source: str | None = Query(default=None),
     price_type: str | None = Query(default=None),
     db: Session = Depends(get_db)
@@ -78,15 +80,16 @@ def get_card_price_summary(
     if card is None:
         raise HTTPException(status_code=404, detail="Card not found")
 
-    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-
     query = db.query(Price).filter(
         Price.card_id == card_id,
-        Price.condition == "NM",
-        Price.grading_company.is_(None),
-        Price.grade.is_(None),
-        Price.observed_at >= cutoff
+        Price.condition == condition,
+        Price.grading_company == grading_company,
+        Price.grade == grade
     )
+
+    if days is not None:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+        query = query.filter(Price.observed_at >= cutoff)
 
     if source:
         query = query.filter(Price.source == source)
