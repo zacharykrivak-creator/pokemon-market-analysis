@@ -22,8 +22,46 @@ def get_db():
         db.close()
 
 
+def build_price_query(
+    db: Session,
+    card_id: str,
+    condition: str | None = None,
+    grading_company: str | None = None,
+    grade: Decimal | None = None,
+    source: str | None = None,
+    days: int | None = None,
+    price_type: str | None = None,
+):
+    query = db.query(Price).filter(
+        Price.card_id == card_id
+    )
+
+    if condition is not None:
+        query = query.filter(Price.condition == condition)
+
+    if grading_company is not None:
+        query = query.filter(
+            Price.grading_company == grading_company
+        )
+
+    if grade is not None:
+        query = query.filter(Price.grade == grade)
+
+    if source is not None:
+        query = query.filter(Price.source == source)
+
+    if price_type is not None:
+        query = query.filter(Price.price_type == price_type)
+
+    if days is not None:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+        query = query.filter(Price.observed_at >= cutoff)
+
+    return query
+
+
 @router.get(
-    "/cards/{card_id}/prices/history",
+    "/cards/{card_id}/prices",
     response_model=list[PriceResponse]
 )
 def get_card_prices(
@@ -39,24 +77,21 @@ def get_card_prices(
     card = db.query(Card).filter(Card.id == card_id).first()
 
     if card is None:
-        raise HTTPException(status_code=404, detail="Card not found")
+        raise HTTPException(
+            status_code=404,
+            detail="Card not found"
+        )
 
-    query = db.query(Price).filter(
-        Price.card_id == card_id,
-        Price.condition == condition,
-        Price.grading_company == grading_company,
-        Price.grade == grade
+    query = build_price_query(
+        db,
+        card_id,
+        condition,
+        grading_company,
+        grade,
+        source,
+        days,
+        price_type
     )
-
-    if days is not None:
-        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-        query = query.filter(Price.observed_at >= cutoff)
-
-    if source:
-        query = query.filter(Price.source == source)
-
-    if price_type:
-        query = query.filter(Price.price_type == price_type)
 
     return query.order_by(Price.observed_at.asc()).all()
 
@@ -78,24 +113,21 @@ def get_card_price_summary(
     card = db.query(Card).filter(Card.id == card_id).first()
 
     if card is None:
-        raise HTTPException(status_code=404, detail="Card not found")
+        raise HTTPException(
+            status_code=404,
+            detail="Card not found"
+        )
 
-    query = db.query(Price).filter(
-        Price.card_id == card_id,
-        Price.condition == condition,
-        Price.grading_company == grading_company,
-        Price.grade == grade
+    query = build_price_query(
+        db,
+        card_id,
+        condition,
+        grading_company,
+        grade,
+        source,
+        days,
+        price_type
     )
-
-    if days is not None:
-        cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-        query = query.filter(Price.observed_at >= cutoff)
-
-    if source:
-        query = query.filter(Price.source == source)
-
-    if price_type:
-        query = query.filter(Price.price_type == price_type)
 
     prices = query.order_by(Price.observed_at.asc()).all()
 

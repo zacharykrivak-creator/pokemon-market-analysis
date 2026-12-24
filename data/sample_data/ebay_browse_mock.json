@@ -1,0 +1,1326 @@
+{
+  "href": "https://api.ebay.com/buy/browse/v1/item_summary/search?q=Pokemon%20Base%20Set%20Charizard",
+  "total": 35,
+  "limit": 50,
+  "offset": 0,
+  "itemSummaries": [
+    {
+      "itemId": "v1|100000000001|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare Near Mint",
+      "price": {
+        "value": "125.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000001",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_01",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1217
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "4.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-02T12:00:00.000Z",
+      "legacyItemId": "100000000001"
+    },
+    {
+      "itemId": "v1|100000000002|0",
+      "title": "PSA 9 Charizard 4/102 Base Set 1999 WOTC",
+      "price": {
+        "value": "850.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000002",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_02",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1234
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-03T12:00:00.000Z",
+      "legacyItemId": "100000000002"
+    },
+    {
+      "itemId": "v1|100000000003|0",
+      "title": "Pokemon card lot 50 cards includes Charizard",
+      "price": {
+        "value": "38.50",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000003",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_03",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1251
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "6.25",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-04T12:00:00.000Z",
+      "itemEndDate": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000004|0",
+      "title": "Charizard Base Set 2 4/130 Holo Rare",
+      "price": {
+        "value": "92.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000004",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_04",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1268
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-05T12:00:00.000Z",
+      "legacyItemId": "100000000004"
+    },
+    {
+      "itemId": "v1|100000000005|0",
+      "title": "Charizard 25th Anniversary Celebrations Classic Collection",
+      "price": {
+        "value": "74.99",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000005",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_05",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1285
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "4.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-06T12:00:00.000Z",
+      "legacyItemId": "100000000005"
+    },
+    {
+      "itemId": "v1|100000000006|0",
+      "title": "Charizard proxy custom card",
+      "price": {
+        "value": "3.99",
+        "currency": "USD"
+      },
+      "condition": "New",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000006",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "1.25",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-07T12:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000007|0",
+      "title": "Charizard orica handmade altered card",
+      "price": {
+        "value": "12.00",
+        "currency": "USD"
+      },
+      "condition": "New",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000007",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US"
+      },
+      "seller": {
+        "username": "seller_07",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1319
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "3.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-08T12:00:00.000Z",
+      "itemEndDate": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000008|0",
+      "title": "Pokemon Base Set Charizard 4/102 played",
+      "price": {
+        "value": "79.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000008",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "seller": {
+        "username": "seller_08",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1336
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-09T12:00:00.000Z",
+      "itemEndDate": "2026-12-10T18:00:00.000Z",
+      "legacyItemId": "100000000008"
+    },
+    {
+      "itemId": "v1|100000000009|0",
+      "title": "1999 WOTC Charizard Holo #4/102 HP",
+      "price": {
+        "value": "54.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000009",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_09",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1353
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "4.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-10T12:00:00.000Z",
+      "legacyItemId": "100000000009"
+    },
+    {
+      "itemId": "v1|100000000010|0",
+      "title": "Pokemon Base Set Charizard 4/102 Damaged",
+      "price": {
+        "value": "29.99",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000010",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_10",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1370
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "6.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-11T12:00:00.000Z",
+      "legacyItemId": "100000000010"
+    },
+    {
+      "itemId": "v1|100000000011|0",
+      "title": "Charizard 4/102 Base Set shadowless PSA 8",
+      "price": {
+        "value": "625.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000011",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_11",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1387
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "8.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-12T12:00:00.000Z",
+      "itemEndDate": "2026-12-13T18:00:00.000Z",
+      "legacyItemId": "100000000011"
+    },
+    {
+      "itemId": "v1|100000000012|0",
+      "title": "Pokemon Charizard Base Set 4/102 BGS 9.5",
+      "price": {
+        "value": "1100.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000012",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-13T12:00:00.000Z",
+      "legacyItemId": "100000000012"
+    },
+    {
+      "itemId": "v1|100000000013|0",
+      "title": "Charizard Base Set holo Japanese language",
+      "price": {
+        "value": "165.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000013",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "JP"
+      },
+      "seller": {
+        "username": "seller_13",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1421
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "8.95",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-14T12:00:00.000Z",
+      "legacyItemId": "100000000013"
+    },
+    {
+      "itemId": "v1|100000000014|0",
+      "title": "リザードン 旧裏 ポケモンカード",
+      "price": {
+        "value": "21000",
+        "currency": "JPY"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000014",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "JP"
+      },
+      "seller": {
+        "username": "seller_14",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1438
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "700",
+            "currency": "JPY"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-15T12:00:00.000Z",
+      "itemEndDate": "2026-12-16T18:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000015|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare NM/M",
+      "price": {
+        "value": "149.95",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000015",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_15",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1455
+      },
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-16T12:00:00.000Z",
+      "legacyItemId": "100000000015"
+    },
+    {
+      "itemId": "v1|100000000016|0",
+      "title": "Charizard 4/102 Base Set no. 4 vintage holo",
+      "price": {
+        "value": "105.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000016",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "seller": {
+        "username": "seller_16",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1472
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "12.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-17T12:00:00.000Z",
+      "itemEndDate": "2026-12-18T18:00:00.000Z",
+      "legacyItemId": "100000000016"
+    },
+    {
+      "itemId": "v1|100000000017|0",
+      "title": "Pokemon Charizard Base Set 4/102 read description",
+      "price": {
+        "value": "68.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000017",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_17",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1489
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "3.75",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-18T12:00:00.000Z",
+      "legacyItemId": "100000000017"
+    },
+    {
+      "itemId": "v1|100000000018|0",
+      "title": "Base Set Charizard holo card excellent condition",
+      "price": {
+        "value": "118.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000018",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-19T12:00:00.000Z",
+      "itemEndDate": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000019|0",
+      "title": "Pokemon Base Set Charizard 4/102 PSA 10 GEM MINT",
+      "price": {
+        "value": "8500.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000019",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_19",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1523
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "15.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-20T12:00:00.000Z",
+      "itemEndDate": "2026-12-21T18:00:00.000Z",
+      "legacyItemId": "100000000019"
+    },
+    {
+      "itemId": "v1|100000000020|0",
+      "title": "Charizard Base Set 4/102 CGC 8.5",
+      "price": {
+        "value": "490.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000020",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_20",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1540
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "9.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-01T12:00:00.000Z",
+      "legacyItemId": "100000000020"
+    },
+    {
+      "itemId": "v1|100000000021|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare LP",
+      "price": {
+        "value": "89.50",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000021",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US"
+      },
+      "seller": {
+        "username": "seller_21",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1557
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.25",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-02T12:00:00.000Z",
+      "legacyItemId": "100000000021"
+    },
+    {
+      "itemId": "v1|100000000022|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare MP",
+      "price": {
+        "value": "72.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000022",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_22",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1574
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-03T12:00:00.000Z",
+      "itemEndDate": "2026-12-04T18:00:00.000Z",
+      "legacyItemId": "100000000022"
+    },
+    {
+      "itemId": "v1|100000000023|0",
+      "title": "Charizard 4/102 Base Set unlimited edition",
+      "price": {
+        "value": "132.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000023",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_23",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1591
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "4.80",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-04T12:00:00.000Z",
+      "legacyItemId": "100000000023"
+    },
+    {
+      "itemId": "v1|100000000024|0",
+      "title": "Pokemon Base Set Charizard holo 4/102 - see photos",
+      "price": {
+        "value": "97.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000024",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "7.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-05T12:00:00.000Z",
+      "itemEndDate": "2026-12-06T18:00:00.000Z",
+      "legacyItemId": "100000000024"
+    },
+    {
+      "itemId": "v1|100000000025|0",
+      "title": "Charizard card vintage Pokemon 1999",
+      "price": {
+        "value": "45.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000025",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_25",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1625
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "3.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-06T12:00:00.000Z"
+    },
+    {
+      "itemId": "v1|100000000026|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare (Italian)",
+      "price": {
+        "value": "115.00",
+        "currency": "EUR"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000026",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "IT"
+      },
+      "seller": {
+        "username": "seller_26",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1642
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "8.00",
+            "currency": "EUR"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-07T12:00:00.000Z",
+      "legacyItemId": "100000000026"
+    },
+    {
+      "itemId": "v1|100000000027|0",
+      "title": "Charizard 4/102 Base Set PSA 7 cert shown",
+      "price": {
+        "value": "350.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000027",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_27",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1659
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "10.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-08T12:00:00.000Z",
+      "itemEndDate": "2026-12-09T18:00:00.000Z",
+      "legacyItemId": "100000000027"
+    },
+    {
+      "itemId": "v1|100000000028|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare damaged crease",
+      "price": {
+        "value": "31.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000028",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US"
+      },
+      "seller": {
+        "username": "seller_28",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1676
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "5.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-09T12:00:00.000Z",
+      "itemEndDate": "2026-12-10T18:00:00.000Z",
+      "legacyItemId": "100000000028"
+    },
+    {
+      "itemId": "v1|100000000029|0",
+      "title": "Pokemon Charizard Base Set 4/102 holo - bundle with sleeves",
+      "price": {
+        "value": "139.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000029",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_29",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1693
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "6.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-10T12:00:00.000Z",
+      "itemGroupType": "SELLER_DEFINED_VARIATIONS",
+      "legacyItemId": "100000000029"
+    },
+    {
+      "itemId": "v1|100000000030|0",
+      "title": "Charizard Base Set 4/102 rebacked altered card",
+      "price": {
+        "value": "22.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000030",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "3.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-11T12:00:00.000Z",
+      "legacyItemId": "100000000030"
+    },
+    {
+      "itemId": "v1|100000000031|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare fresh pull",
+      "price": {
+        "value": "155.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000031",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_31",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1727
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "4.99",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-12T12:00:00.000Z",
+      "legacyItemId": "100000000031"
+    },
+    {
+      "itemId": "v1|100000000032|0",
+      "title": "Pokemon Base Set Charizard 4/102 PSA 6",
+      "price": {
+        "value": "275.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000032",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "seller": {
+        "username": "seller_32",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1744
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "8.50",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-13T12:00:00.000Z",
+      "itemEndDate": "2026-12-14T18:00:00.000Z",
+      "legacyItemId": "100000000032"
+    },
+    {
+      "itemId": "v1|100000000033|0",
+      "title": "Charizard 4/102 Base Set holo card + 49 commons lot",
+      "price": {
+        "value": "62.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000033",
+      "buyingOptions": [
+        "AUCTION"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_33",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1761
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "9.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-14T12:00:00.000Z",
+      "itemEndDate": "2026-12-15T18:00:00.000Z",
+      "legacyItemId": "100000000033"
+    },
+    {
+      "itemId": "v1|100000000034|0",
+      "title": "Pokemon Base Set Charizard 4/102 Holo Rare NM",
+      "price": {
+        "value": "128.00",
+        "currency": "USD"
+      },
+      "condition": "Used",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000034",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US",
+        "postalCode": "20176"
+      },
+      "seller": {
+        "username": "seller_34",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1778
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "",
+            "currency": null
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-15T12:00:00.000Z",
+      "legacyItemId": "100000000034"
+    },
+    {
+      "itemId": "v1|100000000035|0",
+      "title": "Charizard Base Set 4/102 Japanese proxy replica",
+      "price": {
+        "value": "5.00",
+        "currency": "USD"
+      },
+      "condition": "New",
+      "itemWebUrl": "https://www.ebay.com/itm/100000000035",
+      "buyingOptions": [
+        "FIXED_PRICE"
+      ],
+      "itemLocation": {
+        "country": "US"
+      },
+      "seller": {
+        "username": "seller_35",
+        "feedbackPercentage": "99.2",
+        "feedbackScore": 1795
+      },
+      "shippingOptions": [
+        {
+          "shippingCost": {
+            "value": "2.00",
+            "currency": "USD"
+          },
+          "type": "SHIPPING"
+        }
+      ],
+      "categories": [
+        {
+          "categoryId": "183454",
+          "categoryName": "Pokémon Trading Card Singles"
+        }
+      ],
+      "itemCreationDate": "2026-12-16T12:00:00.000Z",
+      "legacyItemId": "100000000035"
+    }
+  ],
+  "next": null
+}
